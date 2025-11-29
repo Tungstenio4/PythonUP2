@@ -1,0 +1,9 @@
+test9|208
+test5|164
+test7|132
+teste2|124
+teste9|118
+teste|90
+teste7|38
+teste6|26
+teste3|0
